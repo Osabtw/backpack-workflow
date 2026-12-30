@@ -1,4 +1,8 @@
-# The Backpack workflow
+# The Backpack workflow, by @Osabtw
+
+<img src="images/osabtw-print.png" width="120" alt="A fingerprint made of the word OSABTW">
+
+**Follow me:** [Instagram](https://www.instagram.com/osabtw/) · [TikTok](https://www.tiktok.com/@osabtw) · [YouTube](https://www.youtube.com/@osabtw)
 
 **[Open the website version](https://osabtw.github.io/backpack-workflow/)**, with a copy button on every prompt.
 
@@ -81,6 +85,8 @@ Before you write a plan:
 1. Tell me back what you understood, in plain words.
 2. Ask me the questions that would change the plan. Give me your pick for each one.
 3. Tell me what is hard, what costs money, and what I should leave out of version 1.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 2. Make it foolproof
@@ -105,6 +111,8 @@ Then write the PRD (the full plan) with:
 Example of a "done when" test: the morning brief arrives by 8 AM, 7 mornings in a row.
 
 Use plain words and explain any technical term the first time. Stop after the PRD and wait for my yes.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 3. Save it and write the design brief
@@ -122,7 +130,11 @@ File 2: a design brief I can give to Codex. It should make sense to someone who 
 - What is already decided, so it doesn't start over
 
 Leave out passwords, account numbers and private names. Tell me where both files are saved.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
+
+**Step 1 of Backpack, by @Osabtw.** This is my own project. Follow along to see what I build next. [Instagram](https://www.instagram.com/osabtw/) · [TikTok](https://www.tiktok.com/@osabtw) · [YouTube](https://www.youtube.com/@osabtw)
 
 ## Step 2: Fix how it looks first
 
@@ -174,6 +186,8 @@ Then make a version I can open and click through, with made-up data:
 - A side menu where the name shows when I hover over an icon
 
 Give me 3 looks that are really different, not the same page in 3 colors. For each one, tell me the colors, the font and how it should feel.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 5. Use my references
@@ -192,6 +206,8 @@ For each one, tell me first:
 3. What you would not borrow, and why
 
 Then add them one at a time and show me each one.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 6. Fix it without starting over
@@ -206,6 +222,8 @@ Keep everything I already have. Change only what is on this list:
 5. Video previews: the glow is too big. Make the picture lift a little instead.
 
 After each fix, look at it on a computer and on a phone. Then tell me what changed and what you left alone. If you think something else should change, pitch it to me. Don't do it yet.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 7. Turn videos into design rules
@@ -218,6 +236,8 @@ I attached videos from designers I like. Go through them closely: the spacing, t
 3. Then keep my design the way it is and pitch the changes you would make. For each one: what it is now, what it would be, and why it helps.
 
 I'll pick the ones I like. Don't redesign the whole thing.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 8. Pack it for Claude Code
@@ -238,7 +258,11 @@ Then write a README that says:
 5. What is still not done
 
 Leave out resumes, passwords, real names and anything personal. List what you left out.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
+
+**Step 2 of Backpack, by @Osabtw.** I picked this look myself, note by note. More of my work is here. [Instagram](https://www.instagram.com/osabtw/) · [TikTok](https://www.tiktok.com/@osabtw) · [YouTube](https://www.youtube.com/@osabtw)
 
 ## Step 3: Give Claude Code context and tools
 
@@ -288,6 +312,8 @@ Don't write any code yet. Tell me, in plain words:
 5. The order you would build it in, and why
 
 Ask me about anything you are not sure of. Don't guess.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 10. Learn from GitHub repos
@@ -307,6 +333,8 @@ For each one, tell me:
 4. Anything that looks unsafe
 
 Then turn the best ideas into short rules for this project and save them where you will read them every time.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 11. Build version 1
@@ -327,6 +355,8 @@ Rules:
 - Ask me before anything that costs money, sends something, or deletes something.
 
 After each part, open the app yourself on a phone size and a computer size. Click every button, put it next to the design, and fix what doesn't match. Then show me.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 12. Add one thing you found
@@ -342,6 +372,8 @@ I like the glass look. I don't want you to change my whole app. Keep my layout, 
 4. In Settings, let me turn it on or off and choose how strong it is.
 
 Make sure I can still read everything, and that it stays smooth on my phone.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 13. Teach it your words
@@ -355,7 +387,11 @@ Keep a small glossary in this project. When I describe something, write down:
 - where it is in my app
 
 Use my words when you talk to me, and the real word in your work. If what I said could mean two things, show me both and ask which one.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
+
+**Step 3 of Backpack, by @Osabtw.** Building something with this? Tag me so I can see it. [Instagram](https://www.instagram.com/osabtw/) · [TikTok](https://www.tiktok.com/@osabtw) · [YouTube](https://www.youtube.com/@osabtw)
 
 ## Step 4: When it breaks, explain it
 
@@ -397,6 +433,8 @@ Where: my phone. It worked before I closed the app.
 3. Check that my pictures are saved in a database, not only on one phone. If they aren't, set that up.
 4. Fix it. Then do my exact steps again and show me it works.
 5. Check that nothing else changed, and add a test so it can't break again without us knowing.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 15. Send small fixes in one list
@@ -410,6 +448,8 @@ Everything looks good. Here are my notes, with a screenshot for each one:
 4. To-dos: let me pick high, medium, low or no priority, and add details.
 
 Do them one at a time. For each one, tell me what caused it and show me before and after. If two of them have the same cause, fix the cause. Don't touch anything that is not on this list.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
 
 ### 16. Make it feel smooth
@@ -424,7 +464,11 @@ I opened the app and the motion doesn't look smooth. It looks like 15 FPS, and I
 3. Find what is making it slow, and fix that before you remove any of the design.
 4. Measure it again and give me the before and after numbers.
 5. Test it on a phone size while scrolling, switching pages and opening a box.
+
+Prompt from the Backpack workflow by @Osabtw: osabtw.github.io/backpack-workflow
 ```
+
+**Step 4 of Backpack, by @Osabtw.** Fixed yours? Show me what you made. [Instagram](https://www.instagram.com/osabtw/) · [TikTok](https://www.tiktok.com/@osabtw) · [YouTube](https://www.youtube.com/@osabtw)
 
 ## Keep it safe
 
@@ -432,6 +476,16 @@ I opened the app and the motion doesn't look smooth. It looks like 15 FPS, and I
 - **Never paste passwords or bank logins into a chat.** My Money page still runs on made-up numbers.
 - **Ask for save points.** If a change ruins something, you can go back.
 - **Send a screenshot with every note.** "This box, move it up" is enough when it can see the box.
+
+## This one is mine
+
+Every ridge in this fingerprint is my name. The dates, quotes and pictures are from my own project, and GitHub keeps a dated record of every change I make to this guide.
+
+- **Use the prompts.** Copy them, change them and build your own app. That is what they are for.
+- **Share the link.** Send people here and tag @Osabtw.
+- **Don't repost it as yours.** That means this guide, its pictures, the Backpack name, the lamp logo and the fingerprint.
+
+The full rules are in [LICENSE.md](LICENSE.md).
 
 ## My timeline
 
