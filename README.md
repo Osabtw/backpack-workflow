@@ -1,5 +1,7 @@
 # The Backpack workflow
 
+**Made with Claude, ChatGPT and Claude Code.**
+
 How I built Backpack, my own web app, without knowing how to code. Plan it with Claude. Design it with ChatGPT. Give both to Claude Code and let it build.
 
 This is what I did, in order. The prompts are cleaned-up versions of what I asked. Hover over one (or tap it on your phone) and use the copy button in its corner.
