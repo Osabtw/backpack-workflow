@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>The Backpack workflow</title>
-<meta name="description" content="How I built my own web app with Claude and ChatGPT without knowing how to code. Seven prompts to copy.">
+<meta name="description" content="How I built my own web app with Claude Code and Codex without knowing how to code. 16 prompts to copy.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:wght@500;600&family=Figtree:wght@400;500;700&display=swap">
 <style>
@@ -20,9 +20,9 @@ h3{font-size:18px;margin:0 0 6px}p{margin:0 0 14px;max-width:66ch}a{color:inheri
 header .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 header p{margin:18px 0 0;color:#cfe2d6;font-size:18px}
 .phones{display:flex;gap:18px;justify-content:center}
-figure{margin:0;flex:0 1 230px}figure:last-child{margin-top:34px}
-figure img{display:block;width:100%;height:auto;border-radius:9% / 5%;box-shadow:0 18px 40px #0007}
-figcaption{font-size:14px;margin-top:10px;color:#cfe2d6;text-align:center}
+figure{margin:0}.phones figure{flex:0 1 230px}.phones figure:last-child{margin-top:34px}
+.phones img{display:block;width:100%;height:auto;border-radius:9% / 5%;box-shadow:0 18px 40px #0007}
+figcaption{font-size:14px;line-height:1.4;margin-top:8px;color:var(--dim)}.phones figcaption{color:#cfe2d6;text-align:center}
 nav{display:flex;gap:8px;overflow-x:auto;margin-top:26px}
 nav a{flex:none;padding:10px 16px;border:1px solid #5d8a70;border-radius:99px;text-decoration:none;font-weight:500;font-size:15px}
 nav a:first-child{background:var(--lime);color:#0d2418;border-color:var(--lime)}
@@ -30,7 +30,7 @@ nav a:first-child{background:var(--lime);color:#0d2418;border-color:var(--lime)}
 .step .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:start}
 .step:nth-of-type(even){background:var(--soft)}
 .step h2{margin-bottom:16px}
-blockquote{margin:20px 0 0;font:500 20px/1.4 Gelasio,Georgia,serif}blockquote footer{font:14px/1.4 Figtree,sans-serif;color:var(--dim);margin-top:8px}
+blockquote{margin:0 0 16px;font:500 19px/1.4 Gelasio,Georgia,serif}blockquote footer{font:14px/1.4 Figtree,sans-serif;color:var(--dim);margin-top:4px}
 .prompt{border:1px solid var(--line);border-radius:18px;background:var(--bg);margin-bottom:18px;overflow:hidden}
 .prompt div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 10px 10px 18px;border-bottom:1px solid var(--line)}
 .prompt h3{margin:0;font-size:16px}
@@ -40,112 +40,117 @@ button{font:700 15px Figtree,sans-serif;min-height:44px;padding:0 18px;border:0;
 button:focus-visible,a:focus-visible{outline:3px solid #6fae8a;outline-offset:2px}
 pre{margin:0;padding:16px 18px;font:15.5px/1.55 Figtree,sans-serif;white-space:pre-wrap;overflow-wrap:break-word}
 ul{margin:0;padding-left:20px}li{margin-bottom:10px;max-width:64ch}
-.repos{list-style:none;padding:0;margin-top:20px}.repos a{font-weight:700;overflow-wrap:anywhere}
+.repos{list-style:none;padding:0;margin:22px 0 14px}.repos li{margin-bottom:20px}.repos img{display:block;width:100%;height:auto;border-radius:12px;margin-bottom:8px}.repos a{font-weight:700;overflow-wrap:anywhere}
 ol{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
 ol li{border-top:3px solid var(--lime);padding-top:12px;margin:0;font-size:16px}ol b{display:block;font:600 22px Gelasio,Georgia,serif;margin-bottom:4px}
-@media(max-width:820px){header .in,.step .in{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}ol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){header .in,.step .in{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}ol{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:460px){.tools{grid-template-columns:minmax(0,1fr);gap:16px}}
+.logo{width:34px;height:34px;flex:none;display:block}
+.where{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--dim)}
+.made{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:16px}.made span{display:flex;align-items:center;gap:8px}
+.tools .logos{display:flex;gap:8px;margin-bottom:12px}.tools .logo{width:52px;height:52px}
+.pics{display:grid;gap:14px;margin:22px 0}.pics.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pics img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.step .in{align-items:stretch}.step .left{display:flex;flex-direction:column;justify-content:space-between}.step .prompt:last-child{margin-bottom:0}
+.said{margin-top:26px}.said blockquote:last-child{margin-bottom:0}.said h3{margin-bottom:12px}
 </style>
 </head>
 <body>
 <header class="band deep"><div class="in">
 <div><h1>How I built Backpack without knowing how to code</h1>
-<p>Plan it with Claude. Design it with ChatGPT. Give both to Claude Code and let it build. This is what I did, in order. The prompts are cleaned-up versions of what I asked, ready to copy.</p>
+<p>Plan it in Claude Code. Design it in Codex. Then give Claude Code the design, your references and a few GitHub repos, and let it build. This is what I did, in order.</p>
 <nav aria-label="Steps"><a href="#plan">Plan</a><a href="#design">Design</a><a href="#build">Build</a><a href="#fix">Fix</a><a href="#timeline">Timeline</a></nav>
-<p style="font-size:16px">Made with Claude, ChatGPT and Claude Code.</p></div>
+<p class="made"><span><img class="logo" src="images/logo-claude.png" width="128" height="128" alt="">Claude Code</span><span><img class="logo" src="images/logo-codex.png" width="128" height="128" alt="">Codex</span><span><img class="logo" src="images/logo-github.png" width="128" height="128" alt="">GitHub</span></p></div>
 <div class="phones"><figure><img src="images/first-design.jpg" width="480" height="892" alt="First Backpack design: a pale green home page with a morning brief and a week calendar"><figcaption>First design, Dec 23</figcaption></figure>
 <figure><img src="images/app-now.jpg" width="480" height="892" alt="Backpack now: the Money page with glass cards over a dark picture"><figcaption>The app now (made-up numbers)</figcaption></figure></div>
 </div></header>
 <main>
 <section class="band"><div class="in"><h2 style="margin-bottom:24px">What you need</h2><div class="tools">
-<div><h3>Claude</h3><p>For the plan. Talk to it like a friend.</p></div>
-<div><h3>ChatGPT</h3><p>For the look. Send it screenshots.</p></div>
-<div><h3><a href="https://claude.com/claude-code">Claude Code</a></h3><p>For the build. It writes the code. I used a paid Claude plan.</p></div>
-<div><h3>Your screenshots</h3><p>Apps you already like. I used Rocket Money and Apple Photos.</p></div>
-</div></div></section>
-
-<section class="band step" id="plan"><div class="in"><div><h2>Step 1: Plan before you build</h2>
-<p>Tell Claude everything you want, even if it comes out messy. I rambled. Then let it ask you questions, and go back and forth until the plan sounds right.</p>
-<p>Say no to things too. I cut Alexa and travel so the first version stayed small.</p>
-<p>When you're done, get the plan as a file. That file is what everything else is built on.</p>
-<blockquote>"I want to build an app, first is the propsed app, then the reseach, then the mock up of how i want things to work, the references, then we build"<footer>My real first message, Dec 21, typos and all</footer></blockquote></div>
-<div data-p="1"></div></div></section>
-
-<section class="band step" id="design"><div class="in"><div><h2>Step 2: Fix how it looks first</h2>
-<p>Take the plan to ChatGPT with screenshots of apps you like. For each one, say what you like about it: the big numbers, the cards, the spacing.</p>
-<p>Say what you don't like just as clearly. ChatGPT gave me five new designs and I turned them all down, then went back to the one I liked and kept fixing it.</p>
-<p>At the end, have it pack everything into one folder. That way Claude Code gets the whole story and not only a picture.</p></div>
-<div data-p="2"></div></div></section>
-
-<section class="band step" id="build"><div class="in"><div><h2>Step 3: Give Claude Code context and tools</h2>
-<p>If you only say "build this", you get slop. I gave it the plan, the design folder, and GitHub repos to learn from.</p>
-<ul class="repos">
-<li><a href="https://github.com/iayushch/liquid-glass-dashboard-react">iayushch/liquid-glass-dashboard-react</a><br>The glass look. It has no license, so learn from it and don't copy the code.</li>
-<li><a href="https://github.com/mattpocock/skills">mattpocock/skills</a><br>Ideas for planning before building.</li>
-<li><a href="https://github.com/cursor/plugins/tree/main/pstack">cursor/plugins, the pstack folder</a><br>Ideas for checking the work against the design.</li></ul>
-<p>Claude only read these. Nothing from them was installed.</p></div>
-<div data-p="3"></div></div></section>
-
-<section class="band step" id="fix"><div class="in"><div><h2>Step 4: When it breaks, explain it</h2>
-<p>On Christmas Day my photos stopped showing when I left the app and came back. I didn't know why, so I told Claude what I tapped and what I saw.</p>
-<p>It found the reason: the photos were only saved on each device, not in a database. Now they save to one, and they show up on my phone and my computer.</p>
-<blockquote>"I'm clicking on moments, take me there. And the picture shows I've uploaded something, but I can't even view that."<footer>Part of my real message, Dec 25</footer></blockquote></div>
-<div data-p="4"></div></div></section>
-
+<div><div class="logos"><img class="logo" src="images/logo-claude.png" width="128" height="128" alt=""></div><h3><a href="https://claude.com/claude-code">Claude Code</a></h3><p>For the plan and the build. I used the Opus 5.6 model on a paid Claude plan.</p></div><div><div class="logos"><img class="logo" src="images/logo-codex.png" width="128" height="128" alt=""></div><h3><a href="https://openai.com/codex/">Codex</a></h3><p>For the design. It is inside the ChatGPT app.</p></div><div><div class="logos"><img class="logo" src="images/logo-github.png" width="128" height="128" alt=""></div><h3><a href="#repos">GitHub repos</a></h3><p>Free projects other people share. Claude Code reads them to learn how something is done.</p></div><div><div class="logos"><img class="logo" src="images/logo-rocket-money.png" width="128" height="128" alt=""><img class="logo" src="images/logo-photos.png" width="128" height="128" alt=""></div><h3><a href="#design">References</a></h3><p>Apps, screenshots, recordings and fonts you like. I used Rocket Money, Apple Photos and Google Calendar.</p></div>
+</div><p style="margin:32px 0 0">The prompts are longer, cleaned-up versions of mine, filled in with my own app so you can see how much detail to give. Swap in yours. The quotes are what I really typed or said, shortened.</p></div></section>
+<section class="band step" id="plan"><div class="in"><div class="left"><h2>Step 1: Plan before you build</h2><p class="where"><img class="logo" src="images/logo-claude.png" width="128" height="128" alt=""><span>Claude Code, with Opus 5.6</span></p><p>Tell it everything you want, even if it comes out messy. I talked out loud and rambled. Say what annoys you today, which apps you like, and that you can't code.</p><p>Then go back and forth. Every round I added things, cut things and asked it to poke holes in the plan. I cut Alexa and travel so the first version stayed small.</p><p>Don't let it build yet. End with two files: the full plan, and a design brief for Codex.</p><div class="pics n1"><figure><a href="images/plan.jpg"><img src="images/plan.jpg" width="1005" height="921" loading="lazy" alt="Part of my real plan: version 1, with a done-when test for each part"></a><figcaption>Part of my real plan: version 1, with a done-when test for each part</figcaption></figure></div><div class="pics n1"><figure><a href="images/brief.jpg"><img src="images/brief.jpg" width="1005" height="719" loading="lazy" alt="Part of the real design brief I gave Codex"></a><figcaption>Part of the real design brief I gave Codex</figcaption></figure></div><div class="said"><h3>What I actually said</h3><blockquote>"The app I'm looking to build is more of a personal one, like a central hub for everything that I do."<footer>Dec 21</footer></blockquote><blockquote>"I have 0 coding experience. This is going to be fully vibe coded. But what I do know how to do is provide references"<footer>Dec 23</footer></blockquote><blockquote>"Room Alexa, I think we could just take that one out, just not to overcomplicate it."<footer>Dec 23</footer></blockquote><blockquote>"I like the UI of Rocket Money, so we're going to reverse engineer Rocket Money and see how that thing works."<footer>Dec 23</footer></blockquote><blockquote>"look at the current idea, foolproof it, and see the margin for success and error"<footer>Dec 23</footer></blockquote><blockquote>"Export the chat and the PRD into a file."<footer>Dec 23</footer></blockquote></div></div><div data-p="plan"></div></div></section><section class="band step" id="design"><div class="in"><div class="left"><h2>Step 2: Fix how it looks first</h2><p class="where"><img class="logo" src="images/logo-codex.png" width="128" height="128" alt=""><span>Codex, in the ChatGPT app</span></p><p>Give Codex both files and your references. A reference can be a screenshot, a screen recording or a font. For each one, say what you want from it.</p><p>Then point at things. I clicked on the exact spot in the design and left a short note, like "more space".</p><p>When it changes too much, say so and go back. I asked for five drafts, didn't like any of them, and returned to the one I had.</p><div class="pics n2"><figure><a href="images/ref-google-calendar.jpg"><img src="images/ref-google-calendar.jpg" width="870" height="570" loading="lazy" alt="Google Calendar, for the week view (my events are blurred)"></a><figcaption>Google Calendar, for the week view (my events are blurred)</figcaption></figure><figure><a href="images/ref-fonts.jpg"><img src="images/ref-fonts.jpg" width="870" height="570" loading="lazy" alt="Fonts I liked"></a><figcaption>Fonts I liked</figcaption></figure></div><div class="pics n1"><figure><a href="images/six-designs.jpg"><img src="images/six-designs.jpg" width="1144" height="1128" loading="lazy" alt="Five drafts Codex made. I turned them all down and kept the sixth, the one with the bright outline."></a><figcaption>Five drafts Codex made. I turned them all down and kept the sixth, the one with the bright outline.</figcaption></figure></div><div class="pics n1"><figure><a href="images/kept-design.jpg"><img src="images/kept-design.jpg" width="1140" height="724" loading="lazy" alt="The design I kept and handed to Claude Code (made-up data)"></a><figcaption>The design I kept and handed to Claude Code (made-up data)</figcaption></figure></div><div class="pics n1"><figure><a href="images/folder.jpg"><img src="images/folder.jpg" width="1005" height="755" loading="lazy" alt="Part of the real folder Codex packed for Claude Code"></a><figcaption>Part of the real folder Codex packed for Claude Code</figcaption></figure></div><div class="said"><h3>What I actually said</h3><blockquote>"I need it to be a little bit like, you know, the four boxy, like the, like the Apple, the Apple one."<footer>Dec 23</footer></blockquote><blockquote>"I only want it to refresh the calendar, not the whole page."<footer>Dec 23</footer></blockquote><blockquote>"I love what I already had. I just need you to pitch suggestions based on the videos"<footer>Dec 23</footer></blockquote></div></div><div data-p="design"></div></div></section><section class="band step" id="build"><div class="in"><div class="left"><h2>Step 3: Give Claude Code context and tools</h2><p class="where"><img class="logo" src="images/logo-claude.png" width="128" height="128" alt=""><img class="logo" src="images/logo-github.png" width="128" height="128" alt=""><span>Claude Code with Opus 5.6, plus GitHub repos</span></p><p>If you only say "build this", you get slop. I gave it the plan, the design folder, my references, and GitHub repos to learn from.</p><p>Make it explain the project back to you before it writes anything. If it got something wrong, that is the cheapest time to fix it.</p><ul class="repos" id="repos"><li><a href="https://github.com/iayushch/liquid-glass-dashboard-react"><img src="images/repo-liquid-glass.jpg" width="1000" height="314" loading="lazy" alt="iayushch/liquid-glass-dashboard-react on GitHub"></a><a href="https://github.com/iayushch/liquid-glass-dashboard-react">iayushch/liquid-glass-dashboard-react</a><br>The glass look. It has no license, so learn from it and don't copy the code.</li><li><a href="https://github.com/mattpocock/skills"><img src="images/repo-skills.jpg" width="1000" height="314" loading="lazy" alt="mattpocock/skills on GitHub"></a><a href="https://github.com/mattpocock/skills">mattpocock/skills</a><br>Ideas for planning before building.</li><li><a href="https://github.com/cursor/plugins/tree/main/pstack"><img src="images/repo-plugins.jpg" width="1000" height="314" loading="lazy" alt="cursor/plugins, the pstack folder on GitHub"></a><a href="https://github.com/cursor/plugins/tree/main/pstack">cursor/plugins, the pstack folder</a><br>Ideas for checking the work against the design.</li></ul><p>Claude Code only read these. Nothing from them was installed.</p><div class="pics n1"><figure><a href="images/rules.jpg"><img src="images/rules.jpg" width="1005" height="654" loading="lazy" alt="The look rules Claude Code reads before it changes a screen"></a><figcaption>The look rules Claude Code reads before it changes a screen</figcaption></figure></div><div class="pics n1"><figure><a href="images/gloss.jpg"><img src="images/gloss.jpg" width="1005" height="1026" loading="lazy" alt="Part of my real glossary: my words on the left, the real word next to it"></a><figcaption>Part of my real glossary: my words on the left, the real word next to it</figcaption></figure></div><div class="said"><h3>What I actually said</h3><blockquote>"understand everything that we did do: from the chats and the references I included to the way my UI works and the way I want my UI to feel."<footer>Dec 24</footer></blockquote><blockquote>"whatever code we write, I want us to be checked."<footer>Dec 24</footer></blockquote><blockquote>"one thing that I do miss is that my sidebar is completely changed from the original version."<footer>Dec 24</footer></blockquote></div></div><div data-p="build"></div></div></section><section class="band step" id="fix"><div class="in"><div class="left"><h2>Step 4: When it breaks, explain it</h2><p class="where"><img class="logo" src="images/logo-claude.png" width="128" height="128" alt=""><span>Claude Code, with Opus 5.6</span></p><p>On Christmas Day my photos stopped showing when I left the app and came back. I didn't know why, so I said what I tapped and what I saw.</p><p>It found the reason: the photos were only saved on each device, not in a database. Now they save to one, and they show up on my phone and my computer.</p><p>You don't need the right word. I said the app looked like "15 FPS" and told it that might be the wrong term. It still knew what I meant.</p><div class="pics n2"><figure><a href="images/app-todos.jpg"><img src="images/app-todos.jpg" width="640" height="680" loading="lazy" alt="To-dos with a day, a priority and details"></a><figcaption>To-dos with a day, a priority and details</figcaption></figure><figure><a href="images/app-theme.jpg"><img src="images/app-theme.jpg" width="640" height="680" loading="lazy" alt="Themes, because I asked to change the look myself"></a><figcaption>Themes, because I asked to change the look myself</figcaption></figure></div><div class="said"><h3>What I actually said</h3><blockquote>"I'm clicking on moments, take me there. And the picture shows I've uploaded something, but I can't even view that."<footer>Dec 25</footer></blockquote><blockquote>"it looks like it's moving at like 15 FPS. Like, why is it not smooth?"<footer>Dec 25</footer></blockquote><blockquote>"Make sure when I tap something, it goes immediately."<footer>Dec 25</footer></blockquote><blockquote>"I'm gonna record it and you can analyze the footage."<footer>Dec 26</footer></blockquote></div></div><div data-p="fix"></div></div></section>
 <section class="band"><div class="in"><h2 style="margin-bottom:20px">Keep it safe</h2><ul>
-<li><b>Use made-up data first.</b> Connect your real calendar or email only after the app works.</li>
-<li><b>Never paste passwords or bank logins into a chat.</b> My Money page still runs on made-up numbers.</li>
-<li><b>Ask for save points.</b> If a change ruins something, you can go back.</li>
-<li><b>Send a screenshot with every note.</b> "This box, move it up" is enough when Claude can see the box.</li></ul></div></section>
+<li><b>Use made-up data first.</b> Connect your real calendar or email only after the app works.</li><li><b>Never paste passwords or bank logins into a chat.</b> My Money page still runs on made-up numbers.</li><li><b>Ask for save points.</b> If a change ruins something, you can go back.</li><li><b>Send a screenshot with every note.</b> "This box, move it up" is enough when it can see the box.</li></ul></div></section>
 </main>
 <footer class="band deep" id="timeline"><div class="in"><h2>My timeline</h2><ol>
-<li><b>Dec 21</b>First message to Claude. Just the idea.</li>
-<li><b>Dec 23</b>Plan finished, then over to ChatGPT for the design.</li>
-<li><b>Dec 24, 10:06 PM</b>Gave the design folder to Claude Code.</li>
-<li><b>Dec 24, 11:05 PM</b>First working version.</li>
-<li><b>Dec 25</b>Photos broke. We fixed them the same day.</li></ol>
+<li><b>Dec 21</b>First message in Claude Code. Just the idea.</li><li><b>Dec 23</b>Plan finished with Opus 5.6, then over to Codex for the design.</li><li><b>Dec 24, 10:06 PM</b>Gave the design folder to Claude Code.</li><li><b>Dec 24, 11:05 PM</b>First working version.</li><li><b>Dec 25</b>Photos broke. We fixed them the same day.</li></ol>
 <p style="margin:36px 0 0">You don't need to know how to code. You need to know how to explain your idea. If you build something, show me: <a href="https://www.instagram.com/osabtw/">@osabtw</a></p></div></footer>
 <script>
 {
-const P={1:[["Start the plan",`I want to build an app, and I have no coding experience. Don't build anything yet.
-
-Here is everything I want it to do:
-(ramble here: what it does, who it's for, what annoys you today, what apps you like)
-
-First, ask me the questions you need answered, in plain words.
-Then write me a plan with:
-1. The problem it solves
-2. The 3 things version 1 must do, and what can wait
-3. Each screen and what is on it
-4. What it will cost me and what could go wrong
-5. The order to build it in
-
-Stop after the plan and wait for my yes.`],["Get the plan out",`Put the full plan in one file I can download. Then write a second file: a design brief I can give to ChatGPT, with the plan, the list of screens, and what I said I like and don't like.`]],
-2:[["Design it in ChatGPT",`I'm designing an app and Claude Code will build it. I have no coding background. The plan is attached, and so are screenshots of apps I like.
-
-1. For each screenshot, tell me exactly what to borrow: layout, spacing, colors, type.
-2. Show me 3 different looks for the home screen. It needs its own look, not a copy.
-3. Once I pick one, make a version I can click through, phone first, with made-up data.
-4. Tell me what is missing or confusing, and what you would cut.
-
-Change only what I ask for. Keep the rest the same.`],["Pack it for Claude Code",`Put everything into one folder for Claude Code: the latest version of the design, my reference screenshots, a list of every change I asked for and why, and what is real and what is made up. Add a README that says what to read first. Leave out anything personal.`]],
-3:[["Build it in Claude Code",`Read this folder from top to bottom before you do anything: (path to your design folder)
-The plan is here: (path to your plan)
-
-Understand how I want it to look and feel, not only what it does. The design is already approved, so match it and don't redesign it.
-
-Learn from these repos. Read them only. Don't install or run anything, and check the license before you use any code:
-(links)
-
-Then tell me in plain words what you understood, what is missing, and the order you'll build in. After my yes, build version 1 with made-up data. Open it yourself, check every screen on a phone size, and compare it with the design before you show me. Make a save point after each part that works.`],["Add one thing you found",`I like how this looks: (link or screenshot)
-I don't want you to change the whole thing. Just add this one part to what we already have, and show me before and after.`]],
-4:[["Tell it what broke",`Something broke.
-What I did: (each tap, in order)
-What I expected:
-What I saw instead: (add a screenshot)
-Where: (phone or computer, which browser)
-
-Find the real reason first and explain it to me in plain words. Make it break again yourself, fix it, then show me it no longer happens. Check that nothing else changed.`]]};
+const P={
+"plan": [
+[
+"1. Tell it everything",
+"I want to build an app. I have 0 coding experience, so this will be fully vibe coded. What I can do is give you references and tell you what I like. We are only planning right now. Don't build anything yet.\n\nWHAT IT IS\nA personal hub for everything I do, in one place.\n\nWHAT I WANT IT TO DO\n- Every morning: a brief with my calendar, emails that need a reply, and what is due.\n- Every evening: \"This is the money that was spent today.\" Then ask me who, where and what it was for. If it was food, was it breakfast, lunch or dinner?\n- Career: every job I applied to, by company. When I click one, show the role, the date, the stage and who I talked to.\n- Email: sorted into boxes, so I stop missing important ones.\n- It has to work on my phone and my computer.\n\nWHAT ANNOYS ME TODAY\nMy money, email, calendar and contacts all live in different apps, and things get missed.\n\nAPPS I LIKE\nRocket Money, for the clean cards and big numbers.\n\nWHAT I ALREADY PAY FOR\n[your subscriptions, so it doesn't suggest new ones]\n\nBefore you write a plan:\n1. Tell me back what you understood, in plain words.\n2. Ask me the questions that would change the plan. Give me your pick for each one.\n3. Tell me what is hard, what costs money, and what I should leave out of version 1."
+],
+[
+"2. Make it foolproof",
+"Look at the current plan and foolproof it. Assume it fails. Tell me why it failed and what we should change now.\n\nThen draft the next steps for everything it needs:\n- Front end: each screen, and what is on it from top to bottom\n- Back end: where my information is saved, and what runs on its own\n- Accounts, keys and subscriptions: what each one is for, what it costs a month, and whether there is a free option\n- Privacy: what it can see, what it must never do, and what needs my yes first\n\nThen write the PRD (the full plan) with:\n1. The problem, in two sentences\n2. Goals, with a number for each so I know if it works\n3. Version 1: only 3 things. For each one, what it does and a \"done when\" test I can check myself\n4. Version 2, later, and what we are not building\n5. The order to build it in\n6. The risks, and the odds this works\n\nExample of a \"done when\" test: the morning brief arrives by 8 AM, 7 mornings in a row.\n\nUse plain words and explain any technical term the first time. Stop after the PRD and wait for my yes."
+],
+[
+"3. Save it and write the design brief",
+"Export this into two files I can keep.\n\nFile 1: the full plan, plus our chat, so nothing gets lost.\n\nFile 2: a design brief I can give to Codex. It should make sense to someone who never saw this chat. Include:\n- What the app is, who it is for, and that I have no coding background\n- Every screen in version 1 and what is on it\n- What I said I like and don't like, in my own words\n- What I want back: real examples to borrow from, 3 different looks, the phone layout of each screen, and what is missing or confusing\n- What is already decided, so it doesn't start over\n\nLeave out passwords, account numbers and private names. Tell me where both files are saved."
+]
+],
+"design": [
+[
+"4. Start the design",
+"I'm building an app: one central hub for my day. I attached the plan and the design brief from Claude Code. I want us to work on how it looks, together. You design, Claude Code builds it later.\n\nFirst:\n1. Read both files and check the plan. Tell me what is missing, confusing or too much.\n2. Ask me any and all questions you need to make this real.\n\nThen make a version I can open and click through, with made-up data:\n- Home: good morning, today's priorities, a calendar that looks like a real calendar, what needs my attention, money, and the evening check-in\n- On a computer: boxes side by side, four together, like Apple's widgets\n- On a phone: the same boxes, one below the other\n- A side menu where the name shows when I hover over an icon\n\nGive me 3 looks that are really different, not the same page in 3 colors. For each one, tell me the colors, the font and how it should feel."
+],
+[
+"5. Use my references",
+"I attached my references. Borrow the idea. Don't copy the brand.\n\n- Google Calendar screenshot: I want the week view, and the small pop-up when I click on an event.\n- Rocket Money recording: I want the clean cards, the big numbers, and one clear thing per section.\n- Fonts screenshot: add these as choices in Settings.\n- [your reference]: [the one thing you like about it]\n\nFor each one, tell me first:\n1. What exactly makes it feel good: spacing, size, color or motion\n2. Where it fits in my app\n3. What you would not borrow, and why\n\nThen add them one at a time and show me each one."
+],
+[
+"6. Fix it without starting over",
+"Keep everything I already have. Change only what is on this list:\n\n1. Calendar: when I go to the next week, refresh only the calendar, not the whole page.\n2. Calendar: highlight today. Right now the wrong day is highlighted.\n3. Side menu: the hover shape and the clicked shape should be the same size, with rounded corners.\n4. Home: more space between the title and the first box.\n5. Video previews: the glow is too big. Make the picture lift a little instead.\n\nAfter each fix, look at it on a computer and on a phone. Then tell me what changed and what you left alone. If you think something else should change, pitch it to me. Don't do it yet."
+],
+[
+"7. Turn videos into design rules",
+"I attached videos from designers I like. Go through them closely: the spacing, the type, the colors, the motion, and what they remove.\n\n1. Write me a one-page design philosophy for my app based on them. Give exact rules, like which spacing sizes to use and when something is allowed to move.\n2. Wait for me to approve it.\n3. Then keep my design the way it is and pitch the changes you would make. For each one: what it is now, what it would be, and why it helps.\n\nI'll pick the ones I like. Don't redesign the whole thing."
+],
+[
+"8. Pack it for Claude Code",
+"We've done great work. Now pack everything so I can take it to Claude Code and keep building. Sort it into folders:\n\n- app: the latest version of the design\n- versions: every older version we still have, and which ones I turned down\n- references: every screenshot, video and font I gave you, and what I liked about each\n- notes: every change I asked for, in order, and why\n\nThen write a README that says:\n1. What to read first\n2. What the app is and how I want it to feel, in extreme detail\n3. What is real, what is only a picture, and what uses made-up data\n4. What I never want changed\n5. What is still not done\n\nLeave out resumes, passwords, real names and anything personal. List what you left out."
+]
+],
+"build": [
+[
+"9. Read everything first",
+"Take a look at this folder: [path to your design folder]\nThe plan is here: [path to your plan]\n\nThis is a continuation of the app I'm building. Do a deep analysis of everything in there, from top to bottom: the chats, the references and the progress. Start with the README.\n\nThe design is newer than the plan, so where they don't agree, the design wins.\n\nDon't write any code yet. Tell me, in plain words:\n1. What the app is and how I want it to feel\n2. What already works, and what is only a picture\n3. What has to happen behind the scenes for each screen to work for real\n4. What is missing, and what you need from me\n5. The order you would build it in, and why\n\nAsk me about anything you are not sure of. Don't guess."
+],
+[
+"10. Learn from GitHub repos",
+"Before we build, learn from these repos. Read them only. Don't install or run anything.\n\n- https://github.com/iayushch/liquid-glass-dashboard-react (the glass look)\n- https://github.com/mattpocock/skills (how to plan and work in small steps)\n- https://github.com/cursor/plugins/tree/main/pstack (how to check your own work)\n- [any repo you found]\n\nFor each one, tell me:\n1. What it does, in one plain sentence\n2. The one or two ideas worth using in my app\n3. The license, and whether I'm allowed to use the code. If there is no license, take the idea only and write our own.\n4. Anything that looks unsafe\n\nThen turn the best ideas into short rules for this project and save them where you will read them every time."
+],
+[
+"11. Build version 1",
+"My yes is for version 1 only. Build it in this order:\n1. The home screen and the menu, matching the design\n2. Saving my information, so it is still there when I close the app\n3. The calendar\n4. To-dos\n5. Everything else, one part at a time\n\nRules:\n- The design is approved. Match it. Don't redesign the menu or move things around.\n- Use made-up data until I say to connect something real.\n- Never put my emails, contacts or passwords in the code.\n- Make a save point after each part that works, so we can go back.\n- Ask me before anything that costs money, sends something, or deletes something.\n\nAfter each part, open the app yourself on a phone size and a computer size. Click every button, put it next to the design, and fix what doesn't match. Then show me."
+],
+[
+"12. Add one thing you found",
+"I saw someone with a dashboard I really like: [link or screenshot]\n\nI like the glass look. I don't want you to change my whole app. Keep my layout, my colors and my menu.\n\n1. Tell me what makes it look like that.\n2. Try it on one box first, and show me before and after.\n3. If I like it, use it everywhere it makes sense.\n4. In Settings, let me turn it on or off and choose how strong it is.\n\nMake sure I can still read everything, and that it stays smooth on my phone."
+],
+[
+"13. Teach it your words",
+"I don't know the technical words for things. I'll say \"I want this bar to glow when I move it.\"\n\nKeep a small glossary in this project. When I describe something, write down:\n- what I said\n- the real word for it\n- where it is in my app\n\nUse my words when you talk to me, and the real word in your work. If what I said could mean two things, show me both and ask which one."
+]
+],
+"fix": [
+[
+"14. Tell it what broke",
+"Something broke.\n\nWhat I did: I opened the app on my phone, went to Moments and added a picture. Then I closed the app and came back.\nWhat I expected: my picture is still there, on my phone and on my computer.\nWhat I saw: it says I uploaded something, but I can't view it.\nWhere: my phone. It worked before I closed the app.\n[add a screenshot or a screen recording]\n\n1. Make it happen again yourself before you change anything.\n2. Find the real reason and explain it to me in plain words.\n3. Check that my pictures are saved in a database, not only on one phone. If they aren't, set that up.\n4. Fix it. Then do my exact steps again and show me it works.\n5. Check that nothing else changed, and add a test so it can't break again without us knowing."
+],
+[
+"15. Send small fixes in one list",
+"Everything looks good. Here are my notes, with a screenshot for each one:\n\n1. Money: when I tap Recurring, the page jumps back to the top. Keep me where I was.\n2. Menu: if I tap while the page is still scrolling, it only stops the scroll. One tap should always switch pages.\n3. Home: the button at the bottom is too close to the box above it. Add space.\n4. To-dos: let me pick high, medium, low or no priority, and add details.\n\nDo them one at a time. For each one, tell me what caused it and show me before and after. If two of them have the same cause, fix the cause. Don't touch anything that is not on this list."
+],
+[
+"16. Make it feel smooth",
+"I opened the app and the motion doesn't look smooth. It looks like 15 FPS, and I want 60. That might be the wrong term, but hopefully you get what I mean.\n\n[add a screen recording]\n\n1. Go through my recording and tell me the exact moment it gets slow.\n2. Measure it. Don't guess.\n3. Find what is making it slow, and fix that before you remove any of the design.\n4. Measure it again and give me the before and after numbers.\n5. Test it on a phone size while scrolling, switching pages and opening a box."
+]
+]
+};
 for(const box of document.querySelectorAll('[data-p]'))for(const [t,b] of P[box.dataset.p]){
  const d=document.createElement('div');d.className='prompt';d.innerHTML='<div><h3></h3><button type="button">Copy</button></div><pre></pre>';
  d.querySelector('h3').textContent=t;const pre=d.querySelector('pre');pre.textContent=b;const k=d.querySelector('button');k.setAttribute('aria-label','Copy: '+t);
