@@ -148,7 +148,7 @@ Find the real reason first and explain it to me in plain words. Make it break ag
 for(const box of document.querySelectorAll('[data-p]'))for(const [t,b] of P[box.dataset.p]){
  const d=document.createElement('div');d.className='prompt';d.innerHTML='<div><h3></h3><button type="button">Copy</button></div><pre></pre>';
  d.querySelector('h3').textContent=t;const pre=d.querySelector('pre');pre.textContent=b;const k=d.querySelector('button');k.setAttribute('aria-label','Copy: '+t);
- k.onclick=async()=>{try{await navigator.clipboard.writeText(b);k.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);k.textContent='Selected'}setTimeout(()=>k.textContent='Copy',1800)};
+ k.onclick=async()=>{try{await navigator.clipboard.writeText(b);k.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch{}k.textContent=ok?'Copied':'Selected'}setTimeout(()=>k.textContent='Copy',1800)};
  box.append(d)}
 }
 </script>
